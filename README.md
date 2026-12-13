@@ -374,6 +374,7 @@ Providing explanation by backtracking through the reasoning process:
 | Drug-Target Commons | Drug-target interactions | ChEMBL, BindingDB, ... | ✓ |
 | PharmKG-i2b2 | Clinical pharmacology | i2b2, DrugBank, ... | ✓ |
 | KGDRP | Drug discovery | Multiple drug databases | ✓ |
+| [Open Medical Reasoning (WHO ATC)](https://github.com/neurosymbolic-ai/open-medical-reasoning) | Drug-drug interactions, OTC decomposition, R1 cross-allergy | WHO ATC, ONC PDDI, EPha, ANSM (34,658 RDF triples) | ✗ |
 
 #### Medical BKGs
 | BKG | Focus | Data Sources | KGE |
